@@ -1,10 +1,12 @@
 # Angular Json Editor
 
+> **This fork is no longer maintained and has been archived.**
+> The original [mariohmol/ang-jsoneditor](https://github.com/mariohmol/ang-jsoneditor)
+> is actively maintained again – please use it and report issues there.
+
 ## About this repository
 This is a fork of mariohmol's [ang-jsoneditor](https://github.com/mariohmol/ang-jsoneditor)
-with support for Angular 11, 12, 13 and 14.
-This repository will probably become stale,
-when the original will be actively maintained again.
+with support for Angular 11, 12, 13 and 14. The last release of this fork is v14.0.0.
 
 ## About the project
 
